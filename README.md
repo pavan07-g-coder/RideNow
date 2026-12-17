@@ -151,3 +151,9 @@ npm run build
 2. Generate strong secrets for `JWT_SECRET` and `PAYMENT_WEBHOOK_SECRET`.
 3. Set `CLIENT_URL` and `VITE_API_URL` / `VITE_SOCKET_URL` to your deployed domains over HTTPS.
 4. Build the client (`npm run build` in `client/`) and serve via Nginx, Vercel, or Node static hosting alongside the Express API server.
+
+## Project Demonstration Video
+
+Watch the complete RideNow project demonstration:
+
+[▶ Watch RideNow Project Demo](https://drive.google.com/file/d/1sMowXdCv-T-3BXjAqr53LCGNLGX2QnD5/view?usp=sharing)
